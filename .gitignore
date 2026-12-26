@@ -1,0 +1,5 @@
+*.json
+!evidence/*.json
+.env
+.DS_Store
+odc-mcp-token.sh
