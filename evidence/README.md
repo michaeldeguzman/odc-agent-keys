@@ -18,6 +18,10 @@ I read these from the OutSystems MCP on 25 December 2026, two days after the age
 - Asset, portfolio, build, deployment and node keys, the model digest, the template key and the app URL are now `REDACTED`.
 - Each file is one object taken out of the full reply. All other values are as returned.
 
+## Mentor checks
+
+[mentor-checks.md](mentor-checks.md) has the exact reply when a second publish was refused on 26 December 2026, and the names of the Mentor and publishing tools on the server.
+
 ## Screenshots
 
 I took the screenshots on 23 December 2026. Session and run IDs are blurred, and most images are cropped. A torn edge marks where I joined two screenshots or cut part of a page.
