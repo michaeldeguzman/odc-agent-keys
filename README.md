@@ -2,7 +2,7 @@
 
 ![A robot wearing an API client badge, holding an OutSystems Developer Cloud key ring](evidence/images/banner.png)
 
-Setup, prompts and commands for the article "I Gave an ODC Agent the Keys to Its Own Tenant".
+Setup, prompts and commands for the article [I Gave an ODC Agent the Keys to Its Own Tenant](https://medium.com/@michael.de.guzman/i-gave-an-odc-agent-the-keys-to-its-own-tenant-dc617804575e).
 
 An agent built in OutSystems Developer Cloud (ODC) connects to the [OutSystems MCP](https://success.outsystems.com/documentation/outsystems_developer_cloud/agentic_development/outsystems_mcp/) of its own tenant through an API client. It reads the tenant, changes an app through Mentor, and publishes it to Development. Then you take the permission away and watch it get refused.
 
@@ -105,7 +105,7 @@ Q='{"jsonrpc":"2.0","id":2,"method":"tools/list"}'
 mcp "$Q" | jq '.result.tools | length'
 ```
 
-I got 81 tools.
+I got 81 tools on 23 December 2026, and 82 on 1 January 2027. OutSystems adds and removes tools, so your number may differ.
 
 ```bash
 full env_list '{}'
